@@ -4,7 +4,7 @@
 
 Hoy dedicaremos esta pequeña entrada a una lengua auxiliar llamada Esperanto.
 
-**L.L. Zamenhof 1859 - 1917**, de profesión oftalmólogo y escritor, creó una lengua universal sencilla y rápida de aprender, además tenía la esperanza que podría traer la paz mundial ya que consistía en una mezcla de diferentes lenguas (entre ellas encontramos elementos de las lenguas románicas como italiano, francés o latín o en menor medida de lenguas germánicas o eslavas) para que ninguna nacionalidad pudiese sentirse afectada.
+, de profesión oftalmólogo y escritor, creó una lengua universal sencilla y rápida de aprender, además tenía la esperanza que podría traer la paz mundial ya que consistía en una mezcla de diferentes lenguas (entre ellas encontramos elementos de las lenguas románicas como italiano, francés o latín o en menor medida de lenguas germánicas o eslavas) para que ninguna nacionalidad pudiese sentirse afectada.
 El idioma cuenta con una sintaxis regular y fácil para permitir una rápida adquisición, no obstante cuenta con más de dos millones de hablantes por todo el mundo. 
 El esperanzo no pretende substituir alguna lengua sino más bien ser una lengua auxiliar con la que poder comunicarse con personas que hablen diferentes lenguas. 
 ![](http://fotos.subefotos.com/b655402fcad45eeff83dd3512930044fo.jpg)
