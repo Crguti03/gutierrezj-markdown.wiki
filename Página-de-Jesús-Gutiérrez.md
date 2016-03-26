@@ -14,3 +14,9 @@ Como puede observarse, las terminaciones indican si se trata de un verbo (y en q
 
 ![https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif)
 Oh sí, sí, cool ;)
+
+
+
+
+**Esta es mi práctica 2 de LMWeb 2016.**
+
