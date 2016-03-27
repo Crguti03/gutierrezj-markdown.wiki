@@ -15,6 +15,11 @@ Como se puede apreciar, las sufijos sintácticos indican la clase gramatical a l
 
 ![http://photos2.meetupstatic.com/photos/event/e/6/b/5/600_442319061.jpeg](http://photos2.meetupstatic.com/photos/event/e/6/b/5/600_442319061.jpeg)
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=UzDS2WyemBI)
+
+Si tienes curiosidad por conocer como suena el esperanto, aquí tienes un video para chequear esperando para tí!.
+
+
 ![https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif)
 Oh sí, sí, cool ;)
 
