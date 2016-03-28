@@ -2,7 +2,7 @@
 
 ***
 
-Hoy dedicaremos esta pequeña entrada a una lengua auxiliar llamada Esperanto.
+Hoy dedicaremos esta pequeña entrada a una lengua auxiliar llamada Esperanto. ![http://www.paraespirita.com.br/site3/images/stories/_2011/esperanto.jpg](http://www.paraespirita.com.br/site3/images/stories/_2011/esperanto.jpg)
  
 **L.L. Zamenhoh 1859-1917**, de profesión oftalmólogo y escritor, creó una lengua universal sencilla y rápida de aprender, además tenía la esperanza que podría traer la paz mundial ya que consistía en una mezcla de diferentes lenguas (entre ellas encontramos elementos de las lenguas románicas como italiano, francés o latín o en menor medida de lenguas germánicas o eslavas) para que ninguna nacionalidad pudiese sentirse afectada. 
 El idioma cuenta con una sintaxis regular y fácil para permitir una rápida adquisición, no obstante cuenta con más de dos millones de hablantes por todo el mundo. 
@@ -23,7 +23,8 @@ Si tienes curiosidad por conocer como suena el esperanto, aquí tienes un video 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=UzDS2WyemBI)
 
 ![https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/webdr02/2012/11/15/15/anigif_enhanced-buzz-32309-1353011666-19.gif)
-Oh sí, sí, cool ;)
+
+Oh sí, sí, interesante..na ja cool ;)
 
 
 
